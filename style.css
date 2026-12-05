@@ -1,0 +1,32 @@
+/* FONT STYLES */
+
+/* CSS ROOT  */
+:root {
+    --primary-color: ;
+    --secondary-color: ;
+    --tertiary-color: ;
+    --font-heading: ;
+    --font-body: ;
+}
+
+/* UNIVERSAL SELECTOR */
+* {
+    box-sizing: border-box;
+}
+
+/* MEDIA QUERIES */
+
+/* LAPTOP RESPONSIVE */
+@media screen and (max-width: 1024px) {
+
+}
+
+/* TABLET RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 425px) {
+    
+}
